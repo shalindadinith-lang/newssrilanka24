@@ -2,9 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://newssrilanka24.com.lk/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://newssrilanka24.com.lk/article/පොලිසිය-හරියට-වැඩ-කරන-නිසා-දැන්-පෙරට-වඩා-ජාත්-යන්තර-සහයෝගය-ල-7hhg3/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newssrilanka24.com.lk/article/ශ්-රී-ලංකාව-අවට-මුහුදේ-විදෙස්-පර්යේෂණ-නෞකා-සහ-ඔත්තු-නැව්-ගැට-xd3ff/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newssrilanka24.com.lk/article/බිත්තර-50-දක්වා-ඉහලට-7l9qm/</loc>
@@ -281,17 +293,5 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://newssrilanka24.com.lk/article/අරුණ-ජයසේකර-ඇමතිකමෙන්-ඉවත්-කරන්නැයි-කතෝලික-සභාවෙන්-දන්වයි-rc5io/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://newssrilanka24.com.lk/article/රනිල්ට-ලොකු-ලෙඩක්-කැරකේ-ජනපතිව-සිටියදී-පැද්ද-මෝටර්-රථයේ-අංකය-jhri5/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>
