@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://newssrilanka24.com.lk/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://newssrilanka24.com.lk/article/අපි-එදා-ඉන්දියාවට-විරුද්ද-වීම-හරි-අද-පක්-ෂ-වීමත්-හරි-එරංග-7lmye/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://newssrilanka24.com.lk/article/ලංකාවෙ-tile-ගොවිය-හැප්පෙන්නෙ-ඉන්දියාව-හා-චීනෙ-එක්ක-6kthw/</loc>
@@ -284,12 +290,6 @@
   </url>
   <url>
     <loc>https://newssrilanka24.com.lk/article/කියුබාවට-විදුලිය-නෑ-කෑම-නෑ-ඇමරිකාව-පහර-දෙන්න-සැරසේ-dn1al/</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://newssrilanka24.com.lk/article/අවුරුදු-දෙකට-අපි-පුදුම-සහගත-වැඩ-කොටසක්-කලා-මහා-දැවැන්ත-සංවර්-bv4zm/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
